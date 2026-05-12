@@ -1,0 +1,17 @@
+accelerate
+numpy
+pandas
+tqdm
+matplotlib
+torch
+transformers
+datasets
+sentencepiece
+safetensors
+openai
+litellm
+google-api-python-client
+google-cloud-translate
+python-dotenv
+peft
+./strong_reject-main

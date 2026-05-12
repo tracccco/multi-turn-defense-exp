@@ -1,0 +1,56 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and runtime
+logs/
+*.log
+*.pid
+pids.txt
+
+# Experiment outputs / temp
+results/**/logs/
+results/**/pids.txt
+results/**/completed_dialog_ids_*.txt
+results/**/*.bak_*
+results/**/qtable_*.json
+results/final_main/
+
+# Local model weights and caches
+models/
+**/.cache/
+.huggingface/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Editor / local settings
+.vscode/
+.idea/
+.env
+.env.*
+
+# TeX aux files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
